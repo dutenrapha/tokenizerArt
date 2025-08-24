@@ -1,0 +1,9 @@
+{
+  "name": "NOMAD42 NFT",
+  "description": "NFT created for the TokenizeArt project by 42.",
+  "image": "ipfs://bafybeibjgmr54wrdex4qcklxs3d67svbhal6kyz6jri4opqykedwngiykm",
+    "attributes": [
+    { "trait_type": "Artist", "value": "rduteneke" },
+    { "trait_type": "Collection", "value": "NOMAD42" }
+  ]
+}
